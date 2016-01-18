@@ -42,7 +42,7 @@ spacey
 hermit
 night-owl
 fish-owner
-only child
+only-child
 perfectionist
 sassy
 realist
